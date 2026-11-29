@@ -1,0 +1,17 @@
+{
+  "project": "reward-hacking",
+  "original_root": "/Users/ahmedmohamed/Documents/ChatGPT/SPAR",
+  "chat": "[SPAR] reward hacking",
+  "status": "INCOMPLETE_DO_NOT_PUBLISH",
+  "counts": {
+    "copied": 0,
+    "pending_icloud_download": 0,
+    "credential_review_required": 0,
+    "excluded": 0
+  },
+  "code_files_identified": 0,
+  "code_files_copied": 0,
+  "remote_source_reconciliation_pending": true,
+  "remote_note": "The latest source is in the private retained RunPod volume sflbleohh6, including /workspace/project2_stage_t_20261029. Earlier stages and source archives must also be inventoried. Do not substitute awareness/, OneShot/, EvaluationAwarenessTransfer/, or ProposalA/.",
+  "files": []
+}
