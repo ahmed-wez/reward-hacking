@@ -1,17 +1,11 @@
 # Reward Hacking — OLMo Project 2
 
-**Partial source preservation — incomplete project.**
+**Recovery placeholder — no source code has been uploaded.**
 
-This private repository preserves 0 files already available from the original project, including 0 code files. No new project files were downloaded from iCloud or RunPod to prepare this snapshot.
+This private repository records the recovery status for the separate OLMo Project 2 research project. No unrelated SPAR project has been substituted.
 
-**No source code is present in this repository yet.** This repository is a recovery placeholder, not a completed backup. No unrelated SPAR project has been substituted.
+Historical records point to RunPod volume `sflbleohh6` and `/workspace/project2_stage_t_20261029`. That volume is not listed in the current storage console, and its files have not been verified as available. Earlier stages and source archives remain unrecovered. `SOURCE_MANIFEST.json` preserves the earlier inventory notes; it is not proof of current remote availability.
 
-The inventory records 0 additional files as unavailable iCloud placeholders. Those files are not inside this snapshot.
+No new project files were downloaded, no stopped compute was restarted, no provider resources were created, and no RunPod credits were purchased. This is not a completed project backup.
 
-The latest source is in the private retained RunPod volume sflbleohh6, including /workspace/project2_stage_t_20261029. Earlier stages and source archives must also be inventoried. Do not substitute awareness/, OneShot/, EvaluationAwarenessTransfer/, or ProposalA/.
-
-RunPod-only source has not been recovered. Current stopped compute was not restarted, no new provider resources were created, and no RunPod credits were purchased.
-
-Credentials, Git history, caches, model weights, and duplicate experiment archives are excluded. This is source preservation, not a complete backup of experimental records. No license has been newly assigned.
-
-Snapshot prepared on 29 November 2026.
+Status checked on 29 November 2026.
